@@ -13,7 +13,7 @@ Tahun Akademik 2026/2027
 | 1 | Umera | 2405903040099 | Ketua kelompok dan dokumentasi metodologi pengolahan citra digital |
 | 2 | Puja Adi Saputra | 2405903040067 | Studi literatur, dokumentasi dataset, dan penelitian terdahulu |
 | 3 | Zaka Alfarizi | 2405903040107 | Penyusunan pendahuluan dan perumusan masalah |
-| 4 | Nadzila Audia Putri | 2405903040063 | Dokumentasi metode klasifikasi dan evaluasi E1 |
+| 4 | Nadzila Audia Putri | 2405903040063 | Tidak ada kontribusi |
 | 5 | Islamiyah Jannatun Khairah | 2405903040041 | Pembahasan hasil eksperimen E2, E3, dan E4 |
 | 6 | Elsa Julia Santy | 2405903040026 | Pengolahan dataset, implementasi program, pelaksanaan eksperimen, dan evaluasi model |
 
