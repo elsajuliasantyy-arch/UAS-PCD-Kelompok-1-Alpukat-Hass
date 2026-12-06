@@ -1,0 +1,5 @@
+Algoritma,Parameter terbaik,Akurasi (rata-rata),Akurasi (std),F1 macro CV (rata-rata),F1 macro CV (std)
+SVM,"{'classifier__C': 1, 'classifier__gamma': 0.01}",0.5669734640210375,0.04182605014038341,0.5613032633994195,0.04190411036059988
+Naive Bayes,{'classifier__var_smoothing': 1e-09},0.5573610756180599,0.03133819499292532,0.5408197850966437,0.045734899725865884
+Decision Tree,"{'classifier__max_depth': 3, 'classifier__min_samples_leaf': 5}",0.5574481824351988,0.04295011300658979,0.5394035829589072,0.03522366414516485
+K-NN,"{'classifier__n_neighbors': 11, 'classifier__weights': 'uniform'}",0.5339406079890966,0.04924040569724629,0.529002749005847,0.048913685831168646
