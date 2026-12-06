@@ -19,6 +19,12 @@ Proyek ini membahas klasifikasi tingkat kematangan buah alpukat Hass menggunakan
 - Data uji: 127 citra
 - Jumlah fitur: 30 fitur
 
+### Akses Dataset dan Data Pendukung
+
+- [Dataset Publik – Kaggle](https://www.kaggle.com/datasets/evanferrao23bai1262/hass-avocado-ripening-photographic-dataset)
+- [Dataset Asli – Mendeley Data](https://doi.org/10.17632/3xd9n945v8.1)
+- [Google Drive – Dataset dan Hasil Eksperimen Kelompok 1](https://drive.google.com/drive/folders/1t4FrlG6WAaCio1gb3ex3leUiTXd3Cr6v?usp=sharing)
+
 ## ⚙️ Metodologi
 
 1. Pengumpulan dan pemeriksaan dataset
