@@ -79,3 +79,19 @@ Repositori ini digunakan sebagai dokumentasi pendukung proyek UAS Pengolahan Cit
 ---
 
 **Kelompok 1 | Teknologi Informasi | Universitas Teuku Umar**
+
+## 💻 Cara Menjalankan Notebook
+
+1. Unduh file `UAS_PCD_Kel1_Notebook.ipynb` dari repository ini.
+2. Buka notebook menggunakan Google Colab.
+3. Unduh file `dataset_klp_1.zip` melalui link Google Drive yang telah disediakan.
+4. Buat folder `PCD_UAS_KELOMPOK_1` pada Google Drive pribadi.
+5. Masukkan file dataset ZIP ke dalam folder tersebut.
+6. Hubungkan Google Colab dengan Google Drive.
+7. Pastikan lokasi dataset sesuai dengan path pada notebook.
+8. Jalankan seluruh sel secara berurutan menggunakan Run All.
+
+Notebook telah dilengkapi dengan output hasil pengolahan citra,
+ekstraksi fitur, visualisasi, dan evaluasi model klasifikasi
+sehingga hasil penelitian juga dapat dilihat tanpa menjalankan
+ulang program.
