@@ -6,6 +6,17 @@ Program Studi Teknologi Informasi
 Universitas Teuku Umar  
 Tahun Akademik 2026/2027
 
+## 👥 Anggota Kelompok 1
+
+| No. | Nama Lengkap | NIM | Peran dan Kontribusi |
+|:---:|---|---|---|
+| 1 | Umera | 2405903040099 | Ketua kelompok dan dokumentasi metodologi pengolahan citra digital |
+| 2 | Puja Adi Saputra | 2405903040067 | Studi literatur, dokumentasi dataset, dan penelitian terdahulu |
+| 3 | Zaka Alfarizi | 2405903040107 | Penyusunan pendahuluan dan perumusan masalah |
+| 4 | Nadzila Audia Putri | 2405903040063 | Dokumentasi metode klasifikasi dan evaluasi E1 |
+| 5 | Islamiyah Jannatun Khairah | 2405903040041 | Pembahasan hasil eksperimen E2, E3, dan E4 |
+| 6 | Elsa Julia Santy | 2405903040026 | Pengolahan dataset, implementasi program, pelaksanaan eksperimen, dan evaluasi model |
+
 ## 📌 Deskripsi Proyek
 
 Proyek ini membahas klasifikasi tingkat kematangan buah alpukat Hass menggunakan pengolahan citra digital, ekstraksi fitur warna, bentuk, dan tekstur, serta algoritma machine learning.
